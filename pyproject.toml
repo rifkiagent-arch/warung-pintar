@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "warung-pintar"
+version = "0.1.0"
+description = "AI-powered mini-POS analyzer untuk warung UMKM Indonesia, powered by Xiaomi MiMo"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "rifkiagent-arch", email = "rifkiagent@gmail.com"},
+]
+requires-python = ">=3.10"
+keywords = ["umkm", "warung", "indonesia", "mimo", "xiaomi", "pos", "ai", "llm"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business",
+    "Natural Language :: Indonesian",
+]
+dependencies = [
+    "click>=8.1",
+    "rich>=13.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov>=4.0",
+    "ruff>=0.1.0",
+]
+
+[project.scripts]
+warung = "warung_pintar.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/rifkiagent-arch/warung-pintar"
+Issues = "https://github.com/rifkiagent-arch/warung-pintar/issues"
+"MiMo Platform" = "https://platform.xiaomimimo.com/"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

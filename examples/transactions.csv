@@ -1,0 +1,64 @@
+timestamp,product,qty,unit_price,category
+2026-05-25 06:48,Indomie Goreng,2,3500,makanan_instan
+2026-05-25 06:48,Aqua 600ml,1,4000,minuman
+2026-05-25 07:12,Beras 5kg,1,68000,bahan_pokok
+2026-05-25 07:30,Indomie Goreng,3,3500,makanan_instan
+2026-05-25 07:45,Teh Botol,2,5000,minuman
+2026-05-25 08:00,Telur Ayam (kg),1,28000,bahan_pokok
+2026-05-25 08:20,Kopi Sachet ABC,5,2000,minuman
+2026-05-25 08:55,Aqua 600ml,2,4000,minuman
+2026-05-25 09:10,Sabun Mandi,1,4500,toiletries
+2026-05-25 09:30,Indomie Goreng,2,3500,makanan_instan
+2026-05-25 10:00,Minyak Goreng 1L,1,18000,bahan_pokok
+2026-05-25 11:15,Roti Tawar,1,15000,roti
+2026-05-25 12:30,Indomie Goreng,4,3500,makanan_instan
+2026-05-25 13:00,Aqua 600ml,3,4000,minuman
+2026-05-25 14:45,Teh Botol,1,5000,minuman
+2026-05-25 15:30,Kopi Sachet ABC,3,2000,minuman
+2026-05-25 16:15,Indomie Goreng,5,3500,makanan_instan
+2026-05-25 16:30,Aqua 600ml,4,4000,minuman
+2026-05-25 16:45,Roti Tawar,1,15000,roti
+2026-05-25 17:00,Beras 5kg,1,68000,bahan_pokok
+2026-05-25 17:15,Telur Ayam (kg),1,28000,bahan_pokok
+2026-05-25 17:30,Indomie Goreng,3,3500,makanan_instan
+2026-05-25 17:45,Aqua 600ml,2,4000,minuman
+2026-05-25 18:00,Susu UHT 250ml,2,7000,minuman
+2026-05-25 18:15,Indomie Goreng,2,3500,makanan_instan
+2026-05-25 18:30,Aqua 600ml,3,4000,minuman
+2026-05-25 18:45,Kopi Sachet ABC,4,2000,minuman
+2026-05-25 19:00,Teh Botol,2,5000,minuman
+2026-05-25 19:30,Indomie Goreng,3,3500,makanan_instan
+2026-05-25 20:00,Sabun Cuci Piring,1,8000,toiletries
+2026-05-26 06:14,Indomie Goreng,2,3500,makanan_instan
+2026-05-26 06:30,Aqua 600ml,2,4000,minuman
+2026-05-26 06:45,Kopi Sachet ABC,4,2000,minuman
+2026-05-26 07:00,Teh Botol,1,5000,minuman
+2026-05-26 07:15,Roti Tawar,1,15000,roti
+2026-05-26 07:30,Indomie Goreng,3,3500,makanan_instan
+2026-05-26 07:45,Telur Ayam (kg),1,28000,bahan_pokok
+2026-05-26 08:00,Aqua 600ml,2,4000,minuman
+2026-05-26 08:15,Susu UHT 250ml,1,7000,minuman
+2026-05-26 08:30,Indomie Goreng,4,3500,makanan_instan
+2026-05-26 09:00,Kopi Sachet ABC,3,2000,minuman
+2026-05-26 09:30,Sabun Mandi,2,4500,toiletries
+2026-05-26 10:00,Beras 5kg,1,68000,bahan_pokok
+2026-05-26 10:30,Minyak Goreng 1L,1,18000,bahan_pokok
+2026-05-26 11:00,Indomie Goreng,2,3500,makanan_instan
+2026-05-26 11:30,Aqua 600ml,3,4000,minuman
+2026-05-26 12:00,Teh Botol,2,5000,minuman
+2026-05-26 12:30,Indomie Goreng,5,3500,makanan_instan
+2026-05-26 13:00,Aqua 600ml,2,4000,minuman
+2026-05-26 13:30,Kopi Sachet ABC,2,2000,minuman
+2026-05-26 14:00,Roti Tawar,1,15000,roti
+2026-05-26 14:30,Susu UHT 250ml,2,7000,minuman
+2026-05-26 15:00,Indomie Goreng,3,3500,makanan_instan
+2026-05-26 16:00,Aqua 600ml,4,4000,minuman
+2026-05-26 16:30,Indomie Goreng,4,3500,makanan_instan
+2026-05-26 17:00,Beras 5kg,2,68000,bahan_pokok
+2026-05-26 17:30,Telur Ayam (kg),1,28000,bahan_pokok
+2026-05-26 18:00,Indomie Goreng,3,3500,makanan_instan
+2026-05-26 18:15,Kopi Sachet ABC,5,2000,minuman
+2026-05-26 18:30,Teh Botol,3,5000,minuman
+2026-05-26 18:45,Aqua 600ml,3,4000,minuman
+2026-05-26 19:00,Roti Tawar,2,15000,roti
+2026-05-26 19:30,Indomie Goreng,2,3500,makanan_instan
